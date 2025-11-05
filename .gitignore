@@ -1,0 +1,33 @@
+# USD 相关
+*.usdz
+*.usdc~
+*.usda~
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# 临时文件
+*.bak
+*.backup
+*.cache
+
